@@ -17,3 +17,56 @@ jobs:
         with:
           name: candy-clicker
           path: dist/
+
+  production:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: candy-clicker-production
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: candy-clicker
+          path: ${{ runner.temp }}/site
+      - name: Publish verified files to production
+        shell: bash
+        run: |
+          set -euo pipefail
+          site="$RUNNER_TEMP/site"
+          for file in index.html THIRD-PARTY-NOTICES.txt assets/albert-sans-OFL.txt \
+                      assets/candy.png assets/albert-sans-{latin,latin-ext}.woff2; do
+            test -s "$site/$file" || { echo "::error::Missing $file"; exit 1; }
+          done
+          compgen -G "$site/assets/*.js" >/dev/null
+          compgen -G "$site/assets/*.css" >/dev/null
+
+          # A slower run must not publish an older main commit.
+          refs=$(git ls-remote --heads origin refs/heads/main refs/heads/production)
+          if [[ $(awk '$2 == "refs/heads/main" {print $1}' <<< "$refs") != "$GITHUB_SHA" ]]; then
+            echo "main has advanced; skipping this build."
+            exit 0
+          fi
+
+          # A fresh index omits source files and obsolete hashed bundles.
+          export GIT_INDEX_FILE="$RUNNER_TEMP/production.index"
+          git read-tree --empty
+          git -c core.autocrlf=false --work-tree="$site" add --force --all -- .
+          tree=$(git write-tree)
+          parents=()
+          if grep -q 'refs/heads/production$' <<< "$refs"; then
+            git fetch --no-tags --depth=1 origin refs/heads/production
+            if [[ $(git rev-parse 'FETCH_HEAD^{tree}') == "$tree" ]]; then
+              echo "Production already matches the verified build."
+              exit 0
+            fi
+            parents=(-p FETCH_HEAD)
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          commit=$(git commit-tree "$tree" "${parents[@]}" -m "Publish verified build $GITHUB_SHA")
+          git push origin "$commit:refs/heads/production"
