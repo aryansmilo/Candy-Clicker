@@ -1,0 +1,182 @@
+#candy-clicker-game {
+  .cc-activity {
+    container-type: inline-size;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+  }
+  .cc-activity details {
+    margin: 0.7em 0;
+    border-block: 1px solid #ad7094;
+    padding: 0.45em 0.25em;
+  }
+  .cc-activity summary {
+    color: #ffd4eb;
+    cursor: pointer;
+    padding: 0.35em;
+  }
+  .cc-activity .game-description {
+    margin: 0.65em 0;
+    line-height: 1.35;
+  }
+  .cc-activity small {
+    display: block;
+    line-height: 1.3;
+  }
+  .cc-activity progress {
+    width: 100%;
+    accent-color: #ff69ad;
+  }
+  .cc-activity button {
+    margin: 0;
+    white-space: normal;
+    font-family: inherit;
+    min-width: 0;
+  }
+  .cc-activity button[aria-pressed="true"] {
+    outline: 2px solid #ffb788;
+    outline-offset: -2px;
+    background-color: #6b3056;
+  }
+  .cc-activity button:focus-visible {
+    outline: 3px dotted #fff;
+    outline-offset: 1px;
+  }
+  .cc-activity button[aria-disabled="true"] {
+    cursor: default;
+  }
+  .cc-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin: 10px 0;
+  }
+  .cc-actions select {
+    max-width: 100%;
+  }
+  .cc-actions button {
+    min-width: 44px;
+  }
+  .cc-crystal {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 12px;
+    align-items: center;
+    background: radial-gradient(
+      ellipse 90px 100% at 42px 50%,
+      #773c7c,
+      transparent
+    );
+  }
+  .cc-plots {
+    display: grid;
+    max-width: 370px;
+    gap: 3px;
+    margin: 12px auto;
+    justify-content: center;
+  }
+  .cc-activity .cc-plots button {
+    display: grid;
+    place-items: center;
+    height: 48px;
+    background: linear-gradient(#75404e, #502a44);
+    color: #ddb2ad;
+    padding: 0;
+  }
+  .cc-rosette {
+    color: #ffdb91;
+  }
+  .cc-activity table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95em;
+  }
+  .cc-activity caption {
+    margin-bottom: 6px;
+  }
+  .cc-activity :is(th, td) {
+    text-align: center;
+    border-bottom: 1px solid #774869;
+    padding: 3px;
+  }
+  .cc-activity th button {
+    width: 100%;
+    padding: 4px;
+  }
+  .cc-sparkline {
+    display: block;
+    margin: auto;
+    width: 100%;
+    min-width: 45px;
+    max-width: 115px;
+    max-height: 26px;
+  }
+  .cc-sockets,
+  .cc-spirits,
+  .cc-spells {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+    margin: 0.7em 0;
+  }
+  .cc-sockets > div {
+    border: 1px solid #aa648d;
+    padding: 3px;
+  }
+  .cc-sockets button {
+    display: block;
+    width: 100%;
+    padding-inline: 2px;
+  }
+  .cc-sockets button + button {
+    margin-top: 3px;
+    font-size: 0.85em;
+  }
+  .cc-spirits button {
+    display: grid;
+    justify-items: center;
+    padding-inline: 4px;
+  }
+  .cc-spells {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cc-spells button {
+    display: grid;
+    gap: 4px;
+    padding: 10px;
+    text-align: start;
+  }
+  .cc-spells button:disabled {
+    opacity: 0.82;
+  }
+  .cc-spells strong {
+    color: #ffdb91;
+  }
+  @container (max-width:380px) {
+    .cc-spells {
+      grid-template-columns: 1fr;
+    }
+    .cc-activity table {
+      font-size: 0.85em;
+    }
+    .cc-activity :is(th, td) {
+      padding-inline: 1px;
+    }
+    .cc-plots {
+      gap: 1px;
+    }
+    .cc-sockets,
+    .cc-spirits {
+      gap: 3px;
+      font-size: 0.92em;
+    }
+  }
+  @media (max-width: 760px), (pointer: coarse) {
+    .cc-activity :is(button, select, summary) {
+      min-height: 44px;
+    }
+    .cc-activity summary {
+      line-height: 1.7;
+    }
+  }
+}

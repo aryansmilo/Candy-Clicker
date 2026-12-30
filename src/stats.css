@@ -1,0 +1,230 @@
+#candy-clicker-game {
+  ﻿.st-book {
+    container-type: inline-size;
+    overflow-wrap: anywhere;
+    font-variant-numeric: tabular-nums;
+  }
+  .st-title,
+  .st-book .game-nav,
+  .st-line,
+  .st-pages,
+  .st-search,
+  .st-meter,
+  .st-book dl > div {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px 10px;
+  }
+  .st-title,
+  .st-pages,
+  .st-book .game-nav {
+    justify-content: center;
+    padding-bottom: 6px;
+  }
+  .st-title {
+    font-size: 20px;
+    padding-bottom: 0;
+    color: #ffdaed;
+  }
+  .st-book .st-speck {
+    display: grid;
+    place-items: center;
+    margin: 0;
+    padding: 0;
+    width: 44px;
+    height: 44px;
+    background: transparent;
+    box-shadow: none;
+    border: 0;
+  }
+  .st-book .st-speck img {
+    display: block;
+  }
+  .st-book .game-nav {
+    gap: 1px;
+    border-block: 2px groove var(--trim);
+    padding: 6px 0;
+    background: transparent;
+  }
+  .st-book .game-nav button[aria-pressed="true"] {
+    color: #ffe8ac;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    border-color: #ffb9d9;
+    background: #662a50;
+  }
+  .st-line,
+  .st-book dl > div {
+    justify-content: space-between;
+    padding: 6px 0;
+  }
+  .st-meter {
+    gap: 4px 10px;
+  }
+  .st-book .st-meter progress {
+    flex: 1 1 70px;
+    min-width: 0;
+    width: auto;
+    height: 13px;
+    max-width: 100%;
+  }
+  .st-meter label,
+  .st-search label {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    max-width: 100%;
+  }
+  .st-search {
+    margin: 12px 0 4px;
+  }
+  .st-search input[type="search"] {
+    flex: 1 1 160px;
+    min-width: 0;
+  }
+  .st-search select {
+    max-width: 100%;
+  }
+  .st-book .st-pages button {
+    min-width: 44px;
+    font-size: 18px;
+    padding-block: 2px;
+  }
+  .st-book table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.97em;
+  }
+  .st-book th,
+  .st-book td {
+    border-bottom: 1px solid #a862845c;
+    padding: 4px 6px;
+    text-align: right;
+    width: 29%;
+  }
+  .st-book th:first-child {
+    width: 42%;
+    text-align: left;
+  }
+  .st-book tbody tr:nth-child(odd),
+  .st-book dl > div:nth-child(odd) {
+    background: #180c1f6e;
+  }
+  .st-book tbody th {
+    font-weight: normal;
+  }
+  .st-book thead th {
+    color: #ffbadb;
+  }
+  .st-book details {
+    border-top: 1px solid #7b4b72;
+  }
+  .st-book summary {
+    cursor: pointer;
+    padding: 7px 0;
+    color: #ffd1e7;
+  }
+  .st-book dl {
+    margin: 3px 0;
+  }
+  .st-book dl > div {
+    padding: 3px 5px;
+  }
+  .st-book dd {
+    margin: 0;
+    text-align: end;
+  }
+  .st-row {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+    padding: 8px 3px;
+    border-bottom: 1px solid #9f618b80;
+    line-height: 1.32;
+  }
+  .st-row > div:first-of-type {
+    min-width: 0;
+  }
+  .st-row small {
+    display: inline-block;
+    margin-left: 8px;
+  }
+  .st-book .st-emblem {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    color: inherit;
+  }
+  .st-frames .st-emblem {
+    background: #17091c;
+    border: 3px ridge #926580;
+  }
+  .st-frames .st-awarded .st-emblem {
+    border-color: #f8b784;
+    background: radial-gradient(#713665, #2b112c);
+  }
+  .st-row:not(.st-awarded) .st-emblem svg {
+    opacity: 0.74;
+    filter: saturate(0.65);
+  }
+  .st-book
+    .st-awarded
+    :is(.achievement-title, .upgrade-title, .building-title) {
+    color: #ffe9ba;
+  }
+  .st-book .st-footer {
+    text-align: center;
+    color: #ebcbed;
+    font-size: 0.9em;
+    padding-top: 8px;
+    border-top: 2px groove var(--trim);
+  }
+  @container (max-width:490px) {
+    .st-line {
+      gap: 3px 10px;
+    }
+    .st-title {
+      font-size: 18px;
+    }
+    .st-book .game-nav button {
+      flex: auto;
+      font-size: 14px;
+      padding-inline: 6px;
+    }
+    .st-row {
+      font-size: 0.94em;
+      gap: 8px;
+    }
+    .st-row small {
+      display: block;
+      margin: 1px 0;
+    }
+    .st-meter label {
+      justify-content: space-between;
+    }
+    .st-search > * {
+      flex: auto;
+    }
+    .st-search label {
+      justify-content: center;
+    }
+    .st-book th,
+    .st-book td {
+      padding-inline: 3px;
+    }
+  }
+  @media (max-width: 760px), (pointer: coarse) {
+    .st-book summary,
+    .st-search label,
+    .st-book .st-pages button,
+    .st-book .game-nav button {
+      min-height: 44px;
+    }
+  }
+}

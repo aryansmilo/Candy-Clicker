@@ -1,0 +1,22 @@
+[
+{"id": "p01", "name": "Cursor", "basePrice": "15", "baseRate": "0.1"},
+{"id": "p02", "name": "Taffy Puller", "basePrice": "100", "baseRate": "1"},
+{"id": "p03", "name": "Berry Terrace", "basePrice": "1100", "baseRate": "9"},
+{"id": "p04", "name": "Sugar Quarry", "basePrice": "12500", "baseRate": "64"},
+{"id": "p05", "name": "Ribbon Press", "basePrice": "155000", "baseRate": "430"},
+{"id": "p06", "name": "Praline Exchange", "basePrice": "2200000", "baseRate": "3100"},
+{"id": "p07", "name": "Aroma Counter", "basePrice": "34000000", "baseRate": "22000"},
+{"id": "p08", "name": "Fizz Lab", "basePrice": "590000000", "baseRate": "170000"},
+{"id": "p09", "name": "Cocoa Ferry", "basePrice": "12e9", "baseRate": "14e5"},
+{"id": "p10", "name": "Caramel Foundry", "basePrice": "290e9", "baseRate": "14e6"},
+{"id": "p11", "name": "Nougat Lift", "basePrice": "8e12", "baseRate": "18e7"},
+{"id": "p12", "name": "Frost Clock", "basePrice": "260e12", "baseRate": "28e8"},
+{"id": "p13", "name": "Truffle Dynamo", "basePrice": "10e15", "baseRate": "52e9"},
+{"id": "p14", "name": "Prism Kettle", "basePrice": "480e15", "baseRate": "12e11"},
+{"id": "p15", "name": "Wish Well", "basePrice": "27e18", "baseRate": "33e12"},
+{"id": "p16", "name": "Spiral Loom", "basePrice": "18e21", "baseRate": "1.2e15"},
+{"id": "p17", "name": "Recipe Engine", "basePrice": "14e24", "baseRate": "56e15"},
+{"id": "p18", "name": "Cloud Pantry", "basePrice": "13e27", "baseRate": "33e17"},
+{"id": "p19", "name": "Dream Kitchen", "basePrice": "14e30", "baseRate": "25e19"},
+{"id": "p20", "name": "Encore Atelier", "basePrice": "18e33", "baseRate": "24e21"}
+]

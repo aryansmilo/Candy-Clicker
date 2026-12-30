@@ -1,0 +1,49 @@
+# Dependencies and build output
+node_modules/
+dist/
+*.zip
+
+# Test runs and generated comparisons (keep historical reference inputs)
+test-results/
+test-results-*/
+playwright-report/
+blob-report/
+coverage/
+/docs/phase-2/after/
+/docs/screenshots/*.png
+!/docs/screenshots/native-zoom-200.png
+
+# Local caches and logs
+.cache/
+.vite/
+.vite-temp/
+.vitest/
+.vitest-cache/
+.eslintcache
+*.tsbuildinfo
+*.log
+
+# Local secrets, private keys and authenticated browser state
+.env
+.env.*
+!.env.example
+.npmrc
+.netrc
+.git-credentials
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+playwright/.auth/
+storageState.json
+
+# Local OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/tasks.json

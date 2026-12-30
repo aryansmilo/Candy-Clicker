@@ -1,0 +1,15 @@
+#candy-clicker-game {
+  .panel.game-confirmation {
+    padding: 16px;
+    overflow: auto;
+    overflow-wrap: anywhere;
+    line-height: 1.4;
+  }
+  .game-confirmation form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 6px;
+    margin-top: 12px;
+  }
+}

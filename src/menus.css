@@ -1,0 +1,86 @@
+#candy-clicker-game {
+  .sky-map {
+    margin: 12px 0;
+    background: radial-gradient(ellipse at 65% 30%, #4d285e, #16091d 75%);
+    padding: 10px;
+    max-height: 40dvh;
+    overflow: auto;
+  }
+  .branch {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: max-content;
+  }
+  .branch strong {
+    width: 108px;
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    background: #240f31;
+    padding: 6px;
+    color: #ffe5fa;
+  }
+  .branch > div {
+    position: relative;
+  }
+  .branch > div:before {
+    content: "";
+    height: 2px;
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    right: 12px;
+    background: #986399;
+  }
+  .panel .sky-map button {
+    border: 1px solid #976487;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    margin: 5px 3px;
+    min-height: 40px;
+    box-shadow: 0 0 9px #b57be044;
+  }
+  .panel .sky-map button.available {
+    box-shadow: 0 0 12px #ffe59985;
+  }
+  @media (max-width: 800px) {
+    .panel .sky-map button {
+      height: 44px;
+      width: 44px;
+    }
+    .branch strong {
+      width: 90px;
+      font-size: 13px;
+    }
+  }
+  .sky-map button {
+    font-size: 24px;
+    color: #a48ea5;
+    padding: 2px;
+    min-height: 44px;
+  }
+  .sky-map button.available {
+    color: #ffe3a1;
+  }
+  .sky-map button.owned {
+    color: #ff98be;
+  }
+  .panel button[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: #683557;
+  }
+  .panel .sky-map [aria-pressed="true"] {
+    outline: 2px solid #fff1bd;
+  }
+  .panel fieldset {
+    min-width: 0;
+    border: 2px ridge #af6d95;
+    margin: 8px 0;
+  }
+  .panel .game-nav {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}

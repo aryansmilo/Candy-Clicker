@@ -1,0 +1,386 @@
+[
+  {
+    "width": 1920,
+    "page": "",
+    "candy": [
+      68.7109375,
+      255.0078125,
+      430.796875,
+      430.796875
+    ],
+    "store": [
+      1613.765625,
+      29,
+      306.234375,
+      1051
+    ],
+    "bar": [
+      0,
+      0,
+      1920,
+      29
+    ],
+    "scroll": 1920,
+    "font": "Georgia, \"Times New Roman\", serif"
+  },
+  {
+    "width": 1813,
+    "page": "",
+    "candy": [
+      64.8828125,
+      177.9765625,
+      406.796875,
+      406.796875
+    ],
+    "store": [
+      1523.828125,
+      29,
+      289.171875,
+      839
+    ],
+    "bar": [
+      0,
+      0,
+      1813,
+      29
+    ],
+    "scroll": 1813,
+    "font": "Georgia, \"Times New Roman\", serif"
+  },
+  {
+    "width": 1813,
+    "page": "-options",
+    "candy": [
+      64.8828125,
+      177.9765625,
+      406.796875,
+      406.796875
+    ],
+    "store": [
+      1523.828125,
+      29,
+      289.171875,
+      839
+    ],
+    "bar": [
+      0,
+      0,
+      1813,
+      29
+    ],
+    "scroll": 1813,
+    "font": "Georgia, \"Times New Roman\", serif"
+  },
+  {
+    "width": 1440,
+    "page": "",
+    "candy": [
+      51.5234375,
+      233.2578125,
+      323.109375,
+      323.109375
+    ],
+    "store": [
+      1190,
+      29,
+      250,
+      871
+    ],
+    "bar": [
+      0,
+      0,
+      1440,
+      29
+    ],
+    "scroll": 1440,
+    "font": "Georgia, \"Times New Roman\", serif"
+  },
+  {
+    "width": 1366,
+    "page": "",
+    "candy": [
+      48.875,
+      186.125,
+      306.5,
+      306.5
+    ],
+    "store": [
+      1116,
+      29,
+      250,
+      739
+    ],
+    "bar": [
+      0,
+      0,
+      1366,
+      29
+    ],
+    "scroll": 1366,
+    "font": "Georgia, \"Times New Roman\", serif"
+  },
+  {
+    "width": 1024,
+    "page": "",
+    "candy": [
+      26.9765625,
+      210.8203125,
+      257.109375,
+      257.109375
+    ],
+    "store": [
+      780,
+      29,
+      244,
+      739
+    ],
+    "bar": [
+      0,
+      0,
+      1024,
+      29
+    ],
+    "scroll": 1024,
+    "font": "Georgia, \"Times New Roman\", serif"
+  },
+  {
+    "width": 1024,
+    "page": "-options",
+    "candy": [
+      26.9765625,
+      210.8203125,
+      257.109375,
+      257.109375
+    ],
+    "store": [
+      780,
+      29,
+      244,
+      739
+    ],
+    "bar": [
+      0,
+      0,
+      1024,
+      29
+    ],
+    "scroll": 1024,
+    "font": "Georgia, \"Times New Roman\", serif"
+  },
+  {
+    "width": 768,
+    "page": "",
+    "candy": [
+      156.15625,
+      224.59375,
+      440.3125,
+      440.3125
+    ],
+    "store": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bar": [
+      0,
+      0,
+      768,
+      44
+    ],
+    "scroll": 768,
+    "font": "Georgia, \"Times New Roman\", serif"
+  },
+  {
+    "width": 768,
+    "page": "-store",
+    "candy": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "store": [
+      0,
+      44,
+      768,
+      932
+    ],
+    "bar": [
+      0,
+      0,
+      768,
+      44
+    ],
+    "scroll": 768,
+    "font": "Georgia, \"Times New Roman\", serif"
+  },
+  {
+    "width": 390,
+    "page": "",
+    "candy": [
+      39,
+      215.265625,
+      304.1875,
+      304.1875
+    ],
+    "store": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bar": [
+      0,
+      0,
+      390,
+      44
+    ],
+    "scroll": 390,
+    "font": "Georgia, \"Times New Roman\", serif"
+  },
+  {
+    "width": 390,
+    "page": "-store",
+    "candy": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "store": [
+      0,
+      44,
+      390,
+      752
+    ],
+    "bar": [
+      0,
+      0,
+      390,
+      44
+    ],
+    "scroll": 390,
+    "font": "Georgia, \"Times New Roman\", serif"
+  },
+  {
+    "width": 390,
+    "page": "-options",
+    "candy": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "store": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bar": [
+      0,
+      0,
+      390,
+      44
+    ],
+    "scroll": 390,
+    "font": "Georgia, \"Times New Roman\", serif"
+  },
+  {
+    "width": 375,
+    "page": "",
+    "candy": [
+      37.5,
+      207.34375,
+      292.5,
+      292.5
+    ],
+    "store": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bar": [
+      0,
+      0,
+      375,
+      44
+    ],
+    "scroll": 375,
+    "font": "Georgia, \"Times New Roman\", serif"
+  },
+  {
+    "width": 375,
+    "page": "-store",
+    "candy": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "store": [
+      0,
+      44,
+      375,
+      720
+    ],
+    "bar": [
+      0,
+      0,
+      375,
+      44
+    ],
+    "scroll": 375,
+    "font": "Georgia, \"Times New Roman\", serif"
+  },
+  {
+    "width": 360,
+    "page": "",
+    "candy": [
+      35.9921875,
+      208.0390625,
+      280.796875,
+      280.796875
+    ],
+    "store": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bar": [
+      0,
+      0,
+      360,
+      44
+    ],
+    "scroll": 360,
+    "font": "Georgia, \"Times New Roman\", serif"
+  },
+  {
+    "width": 360,
+    "page": "-store",
+    "candy": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "store": [
+      0,
+      44,
+      360,
+      708
+    ],
+    "bar": [
+      0,
+      0,
+      360,
+      44
+    ],
+    "scroll": 360,
+    "font": "Georgia, \"Times New Roman\", serif"
+  }
+]
